@@ -1,0 +1,10 @@
+# Lower bounds only. Colab already has all of these except, on some images, pycocotools,
+# which the first notebook cell installs. The exact versions of a run are saved in evidence/environment.json.
+torch>=2.3
+torchvision>=0.18
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.7
+pillow>=10.1
+pycocotools>=2.0.7
+ipython>=7.34
