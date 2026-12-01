@@ -1,0 +1,5 @@
+Generated on 18 November 2026 in the Gemini web app, one fresh chat per prompt, each prompt prefixed
+"Generate an image (photo, no text, single scene):" or "Generate an image (no text, single scene):".
+The files are the full-size JPEG downloads, renamed 01.jpeg to 10.jpeg in prompt order. One render per scene was kept.
+The images take no part in training, model selection or test scoring. The notebook opens them only after
+the selection file and the test tables have been written.

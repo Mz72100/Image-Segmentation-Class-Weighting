@@ -1,0 +1,14 @@
+Zubair: Gemini test-image prompts as sent (one image per prompt, each in a fresh Gemini chat, no text, no collage).
+Purpose: qualitative generalisation check of the frozen, validation-selected model. Emphasis on the
+rare classes (car, chair, clock) at different sizes and in clutter, because the study is about rare-class recall.
+
+01 Realistic photo of a busy café interior, several wooden chairs, two people seated, a round wall clock in the background.
+02 Realistic photo of a quiet suburban driveway with one red hatchback car, no people.
+03 Realistic photo of a classroom with rows of empty plastic chairs and a large clock above the whiteboard.
+04 Realistic street at dusk, a person crossing in front of a parked taxi, a small clock on a shop front.
+05 Cartoon illustration, a child standing on a chair to reach a wall clock.
+06 Oil painting style, a vintage car on a country road with a person walking beside it.
+07 Pixel-art style living room with an armchair, a person reading and a grandfather clock.
+08 Realistic photo looking down from above at a person lying on the floor next to a toppled chair.
+09 Realistic photo of a car parked upside down on its roof after a staged stunt, crowd watching at a distance.
+10 Abstract flat-colour poster: a melting clock draped over a chair, a stylised car silhouette in the corner.
